@@ -38,4 +38,10 @@ These eight hand-built checks are a regression fixture. They provide no estimate
 
 ## Project status
 
-AI-generated starter implementation and tests for a learning project. The current version stops at prompt preparation and quote checks. Model inference, semantic retrieval and a larger held-out evaluation are planned. See the [four-week practice guide](README.zh-CN.md).
+AI-generated starter implementation and tests for a learning project. Semantic retrieval and a larger held-out evaluation are planned.
+
+## Optional local generation
+
+With Ollama running on localhost and a local model already installed, replace MODEL_NAME with its name and run `python ask.py "What does p95 mean?" --model MODEL_NAME`. The [adapter](ask.py) sends the question and top passages to port 11434. Use trusted, locally hosted models and non-sensitive notes. No model is downloaded by the script.
+
+Empty retrieval skips inference. Invalid JSON and unverifiable quotes suppress the answer. The status `quotes_located` means the source and exact text match, without judging whether the claim follows. [Adapter tests](test_ask.py) use simulated HTTP responses. Live model quality remains unmeasured. See the [four-week practice guide](README.zh-CN.md).
