@@ -1,0 +1,7 @@
+[
+  {
+    "claim": "The example uses p95 to describe the 95th percentile.",
+    "source": "evaluation.md#2",
+    "quote": "A p95 value describes the 95th percentile across requests."
+  }
+]
