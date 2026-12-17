@@ -10,6 +10,10 @@ def chat(prompt, model):
     data = {"model": model, "messages": [{"role": "user", "content": prompt}],
             "temperature": 0, "seed": 42, "stream": False, "max_tokens": 160,
             "response_format": {"type": "json_object"}}
+    if prompt.startswith("Choose one sentence"):
+        data["response_format"] = {"type": "json_object", "schema": {
+            "type": "object", "properties": {"id": {"type": "integer"}},
+            "required": ["id"], "additionalProperties": False}}
     conn = HTTPConnection("127.0.0.1", 18765, timeout=100)
     try:
         conn.request("POST", "/v1/chat/completions", json.dumps(data),
