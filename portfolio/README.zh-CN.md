@@ -8,7 +8,7 @@
 
 ### 当前学习项目
 
-[**KnowledgeHub**](https://github.com/Hikl3815/git)　 /　 Python 与 Java
+[**KnowledgeHub**](https://github.com/Hikl3815/knowledgehub)　 /　 Python 与 Java
 
 用 Python 检索中英文笔记，用 Java 调用接口，再检查回答中的引文能否在返回段落中找到。项目初版由 AI 生成，作为我学习检索与引用核对的起点。
 
